@@ -1,14 +1,14 @@
-# Hi, I'm Ishani Bondade 👋
+# Hi, I'm Ishani Bondade
 
 **Master of Data Science and Innovation (MDSI) Candidate | University of Technology Sydney (UTS)**  
 *BE in Artificial Intelligence & Machine Learning*
 
 I am a Sydney-based data science postgraduate focused on building end-to-end machine learning solutions, interpretable predictive models, and interactive data visualisations. My work centres on turning complex, imbalanced datasets into actionable insights using statistical thinking and explainable AI.
 
-- 🔭 **Currently working on:** End-to-end ML portfolio projects, segment-level predictive modelling, and interactive data applications.
-- 🌱 **Focus areas:** Machine learning pipelines, feature engineering, statistical modelling, and model interpretability.
-- 🤝 **Open to:** Data science, machine learning, and AI internships or graduate opportunities across Australia, as well as collaborative data projects.
-- 🎨 **Beyond data:** Acrylic painting and sketching.
+- **Currently working on:** End-to-end ML portfolio projects, segment-level predictive modelling, and interactive data applications.
+- **Focus areas:** Machine learning pipelines, feature engineering, statistical modelling, and model interpretability.
+- **Open to:** Data science, machine learning, and AI internships or graduate opportunities across Australia, as well as collaborative data projects.
+- **Beyond data:** Acrylic painting and sketching.
 
 ---
 
