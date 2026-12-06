@@ -1,6 +1,6 @@
 # Hi, I'm Ishani Bondade
 
-**Master of Data Science and Innovation (MDSI) | University of Technology Sydney (UTS)**  
+**Master of Data Science and Innovation | University of Technology Sydney (UTS)**  
 *BE in Artificial Intelligence & Machine Learning*
 
 I am a Sydney-based data science postgraduate student focused on building end-to-end machine learning solutions, interpretable predictive models, and interactive data visualisations. My work centres on turning complex, imbalanced datasets into actionable insights using statistical thinking and analytics.
