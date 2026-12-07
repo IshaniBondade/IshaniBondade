@@ -12,14 +12,14 @@ I am a Sydney-based data science postgraduate student focused on building end-to
 
 ---
 
-### 🌐 Connect With Me
+### Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ishani-bondade-a1b490281)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ishani.aus1@gmail.com)
 
 ---
 
-### 💻 Technical Stack
+### Technical Stack
 
 **Languages & Databases**  
 ![Python](https://img.shields.io/badge/Python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
